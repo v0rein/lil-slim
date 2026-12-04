@@ -3,9 +3,9 @@
   "version": "0.9.0",
   "description": "Lightweight orchestrator + specialist workflow for Claude Code: 19 agents, 7 skills, 9 hooks (extras/ holds the workflow skills). Ported from oh-my-opencode-slim.",
   "author": { "name": "v0rein" },
-  "homepage": "https://github.com/v0rein/lil-slim",
-  "repository": "https://github.com/v0rein/lil-slim",
+  "homepage": "https://github.com/Hytam-Tech/lil-slim",
+  "repository": "https://github.com/Hytam-Tech/lil-slim",
   "license": "MIT",
   "keywords": ["orchestrator", "subagents", "agents", "hooks", "workflow"],
-  "privacyPolicyUrl": "https://github.com/v0rein/lil-slim#privacy"
+  "privacyPolicyUrl": "https://github.com/Hytam-Tech/lil-slim#privacy"
 }

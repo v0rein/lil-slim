@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" alt="lil-slim" width="320">
+  </picture>
+</p>
+
 # lil-slim
 
 Lightweight orchestrator + specialist workflow for Claude Code, ported from
@@ -16,7 +23,7 @@ Plain markdown, JSON and dependency-free Node scripts: no build, no
 | MCP: `context7`, `gh_grep` (no API key) | `.mcp.json` |
 
 Skipped (OpenCode-only): `reflect`, `codemap`, `clonedeps`, the config skill,
-`apply_patch`, cache hooks, TUI, multiplexer. See `docs/design.md`.
+`apply_patch`, cache hooks, TUI, multiplexer. See `docs/decisions.md`.
 
 ## Install
 
@@ -25,7 +32,7 @@ Requires Claude Code 2.1.275+. Hooks use a prebuilt binary on Linux, macOS and W
 From GitHub (marketplace):
 
 ```bash
-claude plugin marketplace add v0rein/lil-slim
+claude plugin marketplace add Hytam-Tech/lil-slim
 claude plugin install lil-slim@lil-slim-marketplace
 ```
 
@@ -74,7 +81,7 @@ name: reviewer
 description: When Claude should pick this agent, in one or two sentences.
 model: sonnet
 disallowedTools: Edit, Write, NotebookEdit
-skills: [lil-slim:systematic-debugging]
+skills: [lil-slim:step-back]
 ---
 
 Prompt body. Do not dispatch other agents.

@@ -1,9 +1,10 @@
 # lil-slim: design (nama awal: oh-my-claude-slim)
 
 Status: DISETUJUI dan DIIMPLEMENTASI (v0.1.0). Dokumen ini dipertahankan sebagai
-Nama diganti dari `oh-my-claude-slim` menjadi `lil-slim` karena profil validator direktori menandai kata "claude" sebagai nama milik Anthropic. Catatan di bawah memakai nama lama; prefiks agen sekarang `lil-slim:`, folder state `.lil-slim/`.
 catatan keputusan; kode dan README adalah sumber kebenaran. Ditulis dalam
 Bahasa Indonesia (percakapan desain); README berbahasa Inggris.
+
+Nama diganti dari `oh-my-claude-slim` menjadi `lil-slim` karena profil validator direktori menandai kata "claude" sebagai nama milik Anthropic. Catatan di bawah memakai nama lama; prefiks agen sekarang `lil-slim:`, folder state `.lil-slim/`.
 Sumber inspirasi: `oh-my-opencode-slim` (plugin OpenCode, selanjutnya "repo asal").
 
 ## Intent

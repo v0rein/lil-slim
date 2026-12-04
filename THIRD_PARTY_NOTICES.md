@@ -86,7 +86,7 @@ Each is MIT licensed; see the upstream repositories for the full license text. T
 repository ships no top-level LICENSE file; each agent manifest declares `license: MIT` and names
 its author, which is what this notice relies on.
 
-Verified against the marketplace artifact manifests (dist/v3/artifacts/*) on 2026-11-20: authors and the `MIT` license match the list above for all nine agents.
+Verified against the marketplace artifact manifests (dist/v3/artifacts/*) on 2026-11-20: authors and the `MIT` license match the list above for all eleven agents.
 
 ## coleam00/Archon
 
